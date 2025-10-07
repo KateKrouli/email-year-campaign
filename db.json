@@ -1,0 +1,14 @@
+[
+  {
+    "id": "u123",
+    "name": "Катя",
+    "email": "kate@example.com",
+    "games": ["The Sims 4", "Stardew Valley", "Animal Crossing"]
+  },
+  {
+    "id": "u124",
+    "name": "Иван",
+    "email": "ivan@example.com",
+    "games": ["Dota 2", "CS:GO", "Valorant"]
+  }
+]

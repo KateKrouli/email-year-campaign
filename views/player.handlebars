@@ -1,0 +1,14 @@
+<h1>Привет, {{player.name}}!</h1>
+
+<p>Вот твои любимые игры:</p>
+<ul>
+  {{#each player.games}}
+    <li>{{this}}</li>
+  {{/each}}
+</ul>
+
+<p>
+  <a class="button" href="{{player.link}}">Посмотреть профиль</a>
+</p>
+
+<p>Если хочешь повторно получить письмо с ссылкой, <a href="/send">нажми сюда</a>.</p>
